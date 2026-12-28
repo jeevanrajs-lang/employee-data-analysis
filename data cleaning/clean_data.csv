@@ -1,0 +1,7 @@
+id,name,city,salary,date,salary_outlier
+1,Arun,Chennai,30000.0,2026-01-01,True
+2,Priya,Mumbai,45000.0,2026-01-02,False
+3,Rahul,Chennai,55000.0,2026-01-03,False
+4,Divya,Chennai,55000.0,2026-01-04,False
+5,Karthik,Bangalore,60000.0,2026-01-05,False
+6,Meena,Chennai,500000.0,2026-01-06,True
