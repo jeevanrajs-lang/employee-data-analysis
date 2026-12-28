@@ -26,3 +26,8 @@ Salary generally increases with experience.
 The median employee salary is Rs.56,000.
 Conclusion
 This project demonstrates exploratory data analysis, data visualisation and business reporting using Python.
+
+final report 
+- completed data cleaning
+- created five visualisations
+- generated the HTML report
